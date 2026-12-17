@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Adam Mohamed - Web Development Learner and Technology Enthusiast.">
+  <title>Adam Mohamed | Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">AM<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <!-- BACKGROUND EFFECTS -->
+  <div class="particles" id="particles"></div>
+  <div class="cursor-glow"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#home" class="logo">AM<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#approach">Journey</a>
+      <a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          WELCOME TO MY DIGITAL SPACE
+        </div>
+
+        <p class="intro">Hello, I'm</p>
+
+        <h1 class="hero-title">
+          Adam<br>
+          <span>Mohamed.</span>
+        </h1>
+
+        <div class="hero-role">
+          <span id="typing"></span><span class="typing-cursor">|</span>
+        </div>
+
+        <p class="hero-description">
+          Exploring technology, learning to code, and turning creative
+          ideas into digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-gold">
+            Explore My Work <span>↗</span>
+          </a>
+
+          <a href="#contact" class="btn btn-outline">
+            Contact Me
+          </a>
+        </div>
+
+        <div class="hero-social">
+          <span>FOLLOW MY JOURNEY</span>
+          <span class="social-line"></span>
+          <a href="https://www.tiktok.com/@adam..mohamed.7"
+             target="_blank" rel="noopener noreferrer">
+            TikTok ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="gold-core">
+          <span>AM.</span>
+          <small>CREATIVE MIND</small>
+        </div>
+
+        <span class="floating-code code-one">&lt;/&gt;</span>
+        <span class="floating-code code-two">{ }</span>
+        <span class="floating-code code-three">01</span>
+
+        <p class="art-caption">LEARN · BUILD · CREATE</p>
+      </div>
+
+      <a href="#about" class="scroll-indicator">
+        SCROLL TO EXPLORE <span></span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <span class="section-number">01 / ABOUT</span>
+        <h2>Get To Know <span>Me</span></h2>
+        <p>A little introduction about who I am.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-main reveal">
+          <span class="gold-label">WHO I AM</span>
+
+          <h3>
+            I'm a Web Development
+            <span>Learner</span>
+          </h3>
+
+          <p>
+            I'm a student passionate about programming, technology,
+            and building creative digital experiences.
+          </p>
+
+          <p>
+            I'm continuously learning, exploring new technologies,
+            and improving my skills through practice and projects.
+            My goal is to grow into a professional software developer.
+          </p>
+        </div>
+
+        <div class="about-stats reveal">
+          <div class="stat-card">
+            <span class="stat-icon">⌘</span>
+            <h4>Curious Mind</h4>
+            <p>Always exploring new ideas and technologies.</p>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-icon">✦</span>
+            <h4>Creative Thinking</h4>
+            <p>Enjoying the process of turning ideas into projects.</p>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-icon">↗</span>
+            <h4>Always Learning</h4>
+            <p>Building knowledge one step at a time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="section-heading reveal">
+        <span class="section-number">02 / SKILLS</span>
+        <h2>My <span>Skills</span></h2>
+        <p>Technologies and skills I'm learning and developing.</p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <span>01 / STRUCTURE</span>
+          <h3>HTML</h3>
+          <p>Building the structure of web pages.</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <span>02 / DESIGN</span>
+          <h3>CSS</h3>
+          <p>Creating layouts, styles, and responsive designs.</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <span>03 / INTERACTION</span>
+          <h3>JavaScript</h3>
+          <p>Learning interactive and dynamic experiences.</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <span>04 / PROGRAMMING</span>
+          <h3>Python</h3>
+          <p>Exploring programming fundamentals and logic.</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <span>05 / CONNECTIVITY</span>
+          <h3>IoT</h3>
+          <p>Exploring connected devices and smart systems.</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <span>06 / PROBLEM SOLVING</span>
+          <h3>Creative Thinking</h3>
+          <p>Breaking ideas into smaller problems and solutions.</p>
+        </article>
+      </div>
+
+      <div class="skills-note reveal">
+        <span class="note-star">✦</span>
+        <p>I'm learning and improving every day. This is part of my journey.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal">
+        <span class="section-number">03 / SELECTED WORK</span>
+        <h2>My <span>Projects</span></h2>
+        <p>Projects, experiments, and ideas I'm exploring.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-visual visual-one">
+            <span class="visual-symbol">AS<span>.</span></span>
+            <span class="visual-tag">E-COMMERCE CONCEPT</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">BRAND / ONLINE STORE</span>
+            <h3>ASARO</h3>
+            <p>
+              A clothing brand concept focused on building an online
+              shopping experience and a clear visual identity.
+            </p>
+            <div class="tech-tags">
+              <span>Branding</span>
+              <span>Web Design</span>
+              <span>Business</span>
+            </div>
+            <span class="project-status">Concept / In Development</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-two">
+            <span class="visual-symbol">SG<span>.</span></span>
+            <span class="visual-tag">SMART SYSTEM</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">IOT / AUTOMATION</span>
+            <h3>Smart Garage</h3>
+            <p>
+              A smart garage gate training project exploring how
+              connected devices can support automated systems.
+            </p>
+            <div class="tech-tags">
+              <span>IoT</span>
+              <span>ESP32</span>
+              <span>Automation</span>
+            </div>
+            <span class="project-status">Learning Project</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-three">
+            <span class="visual-symbol">&lt;AM/&gt;</span>
+            <span class="visual-tag">PERSONAL WEBSITE</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">WEB DEVELOPMENT</span>
+            <h3>Personal Portfolio</h3>
+            <p>
+              My personal website to introduce myself, share my
+              learning journey, and present my work.
+            </p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <span class="project-status">Personal Project</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-four">
+            <span class="visual-symbol">AI<span>.</span></span>
+            <span class="visual-tag">AI CONCEPT</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">ARTIFICIAL INTELLIGENCE</span>
+            <h3>AI Study Assistant</h3>
+            <p>
+              An idea for a study assistant that could help learners
+              organize topics and understand difficult concepts.
+            </p>
+            <div class="tech-tags">
+              <span>AI</span>
+              <span>Python</span>
+              <span>Education</span>
+            </div>
+            <span class="project-status">Future Concept</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual visual-five">
+            <span class="visual-symbol">☀</span>
+            <span class="visual-tag">WEB APP CONCEPT</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">WEB APPLICATION</span>
+            <h3>Weather App</h3>
+            <p>
+              A planned weather application concept for displaying
+              weather conditions in a simple interface.
+            </p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <span class="project-status">Future Learning Project</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section approach" id="approach">
+      <div class="section-heading reveal">
+        <span class="section-number">04 / MY JOURNEY</span>
+        <h2>How I <span>Grow</span></h2>
+        <p>The mindset behind my learning journey.</p>
+      </div>
+
+      <div class="approach-list">
+        <div class="approach-item reveal">
+          <span>01</span>
+          <h3>Learn</h3>
+          <p>Explore new concepts and understand how technology works.</p>
+        </div>
+
+        <div class="approach-item reveal">
+          <span>02</span>
+          <h3>Practice</h3>
+          <p>Turn what I learn into small experiments and practical tasks.</p>
+        </div>
+
+        <div class="approach-item reveal">
+          <span>03</span>
+          <h3>Build</h3>
+          <p>Create projects that help me improve my skills.</p>
+        </div>
+
+        <div class="approach-item reveal">
+          <span>04</span>
+          <h3>Improve</h3>
+          <p>Learn from mistakes and keep developing my ideas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact-box reveal">
+        <span class="section-number">05 / CONTACT</span>
+
+        <h2>Let's Build Something <span>Great.</span></h2>
+
+        <p>
+          Have a question or an idea? Feel free to reach out.
+        </p>
+
+        <div class="contact-buttons">
+          <a class="btn btn-gold"
+             href="mailto:am8694155@gmail.com">
+            Email Me ↗
+          </a>
+
+          <a class="btn btn-outline"
+             href="https://wa.me/201149235166"
+             target="_blank" rel="noopener noreferrer">
+            WhatsApp ↗
+          </a>
+
+          <a class="btn btn-outline"
+             href="https://www.tiktok.com/@adam..mohamed.7"
+             target="_blank" rel="noopener noreferrer">
+            TikTok ↗
+          </a>
+        </div>
+
+        <p class="contact-note">
+          THANK YOU FOR VISITING MY DIGITAL SPACE
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">AM<span>.</span></a>
+    <p>Designed and built by Adam Mohamed.</p>
+    <p>© <span id="year"></span> All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
